@@ -221,6 +221,11 @@ Lakshmangarh, Rajasthan
     <td>Complexity Analysis of Prim's and Kruskal's Algorithms</td>
     <td><a href="#program-30-Complexity-Analysis-of-Prims-and-Kruskals-Algorithms">Program 30</a></td>
 
+  <tr>
+    <td>31</td>
+    <td>Prim's Algorithm</td>
+    <td><a href="#program-31-Prims-Algorithm">Program 31</a></td>
+
 </tr>
 </table>
 
@@ -2259,3 +2264,124 @@ plt.show()
 ---
 
 <div style="page-break-after: always;"></div>
+
+
+# Program 31:  Prim's  Algorithm
+
+## Aim
+
+To write a Python program to implement Prim's Algorithm to select the minimum-weight edges of a connected weighted undirected graph and calculate their total cost.
+
+## Program
+
+```
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.neighbors = []
+
+
+
+class Graph:
+    def __init__(self):
+        self.nodes = []
+
+ 
+    def add_node(self, data):
+        node = Node(data)
+        self.nodes.append(node)
+        return node
+
+    def add_edge(self, node1, node2, weight):
+        node1.neighbors.append((node2, weight))
+        node2.neighbors.append((node1, weight))
+
+    
+    def print_graph(self):
+        for node in self.nodes:
+            print(node.data, "->", end=" ")
+            for neighbor, weight in node.neighbors:
+                print(f"{neighbor.data}({weight})", end=" ")
+            print()
+
+  
+    def prim(self, source):
+
+        visited = set()
+        visited.add(source)
+
+        selected_edges = []
+        total_cost = 0
+
+        while len(visited) < len(self.nodes):
+
+            min_weight = float('inf')
+            selected_edge = None
+
+            for node in visited:
+                for neighbor, weight in node.neighbors:
+
+                    if neighbor not in visited:
+                        if weight < min_weight:
+                            min_weight = weight
+                            selected_edge = (node, neighbor, weight)
+
+            if selected_edge is None:
+                break
+
+            node1, node2, weight = selected_edge
+
+            selected_edges.append((node1, node2, weight))
+            total_cost += weight
+
+            visited.add(node2)
+
+        return selected_edges, total_cost
+
+
+
+g = Graph()
+
+A = g.add_node("A")
+B = g.add_node("B")
+C = g.add_node("C")
+D = g.add_node("D")
+E = g.add_node("E")
+
+
+g.add_edge(A, B, 2)
+g.add_edge(A, C, 3)
+g.add_edge(B, C, 1)
+g.add_edge(B, D, 4)
+g.add_edge(C, D, 5)
+g.add_edge(C, E, 6)
+g.add_edge(D, E, 2)
+
+
+print("Graph Representation:")
+g.print_graph()
+
+
+selected_edges, total_cost = g.prim(A)
+
+print("\nSelected Edges using Prim's Algorithm:")
+
+for node1, node2, weight in selected_edges:
+    print(f"{node1.data} -- {node2.data} : {weight}")
+
+print("\nTotal Cost:", total_cost)
+
+if len(selected_edges) != len(g.nodes) - 1:
+    print("Warning: Graph is disconnected.")
+```
+
+## Sample Output
+<img width="482" height="261" alt="image" src="https://github.com/user-attachments/assets/196a401e-1ecd-4d13-b293-bd82afb443d3" />
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+
