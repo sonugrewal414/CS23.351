@@ -216,7 +216,7 @@ Lakshmangarh, Rajasthan
     <td>Complexity Analysis of Dijkstra and Bellman-Ford Algorithms</td>
     <td><a href="#program-29-Complexity-Analysis-of-Dijkstra-and-Bellman-Ford-Algorithms">Program 29</a></td>
 
-    <tr>
+  <tr>
     <td>30</td>
     <td>Complexity Analysis of Prim's and Kruskal's Algorithms</td>
     <td><a href="#program-30-Complexity-Analysis-of-Prims-and-Kruskals-Algorithms">Program 30</a></td>
@@ -2166,7 +2166,6 @@ for node, dist in distance.items():
 
 To write a Python program to compare and visualize the time complexity of Dijkstra's Algorithm and Bellman-Ford Algorithm using a graph.
 
-
 ## Program
 
 ```
@@ -2207,6 +2206,7 @@ plt.show()
 ---
 
 <div style="page-break-after: always;"></div>
+
 
 # Program 30:Complexity Analysis of  Prim's and Kruskal's Algorithms
 
@@ -2250,10 +2250,8 @@ plt.grid(True)
 plt.tight_layout()
 plt.show()
 ```
-
 ## Sample Output
 <img width="1000" height="668" alt="image" src="https://github.com/user-attachments/assets/64a8045f-e6e6-4d01-bf55-d42fefece6fe" />
-
 
 
 [Back to Index](#index)
