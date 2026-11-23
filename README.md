@@ -210,7 +210,13 @@ Lakshmangarh, Rajasthan
     <td>28</td>
     <td>Dijkstra's Algorithm</td>
     <td><a href="#program-28-Dijkstra's-Algorithm">Program 28</a></td>
+
+  <tr>
+    <td>29</td>
+    <td>Complexity Analysis of Dijkstra and Bellman-Ford Algorithms</td>
+    <td><a href="#program-29-Complexity-Analysis-of-Dijkstra-and-Bellman-Ford-Algorithms">Program 29</a></td>
     
+</tr>
 </table>
 
 
@@ -2148,3 +2154,55 @@ for node, dist in distance.items():
 ---
 
 <div style="page-break-after: always;"></div>
+
+# Program 29:Complexity Analysis of  Dijkstra and Bellman-Ford Algorithms
+
+## Aim
+
+To write a Python program to compare and visualize the time complexity of Dijkstra's Algorithm and Bellman-Ford Algorithm using a graph.
+import matplotlib.pyplot as plt
+
+## Program
+
+```
+V = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+
+
+E = [v * (v - 1) for v in V]
+
+
+dijkstra = [v**2 + e for v, e in zip(V, E)]
+
+
+bellman_ford = [v * e for v, e in zip(V, E)]
+
+
+plt.figure(figsize=(10, 6))
+
+plt.plot(V, dijkstra, marker='o',
+         color='blue', label="Dijkstra O(V² + E)")
+
+plt.plot(V, bellman_ford, marker='s',
+         color='red', label="Bellman-Ford O(V × E)")
+
+
+plt.title("Time Complexity Comparison: Dijkstra vs Bellman-Ford")
+plt.xlabel("Number of Vertices (V)")
+plt.ylabel("Number of Operations (Approx.)")
+
+plt.legend()
+plt.grid(True)
+
+plt.tight_layout()
+plt.show()
+```
+
+## Sample Output
+<img width="988" height="680" alt="image" src="https://github.com/user-attachments/assets/81758bbf-2d86-49dd-842e-b8fd06d92dae" />
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
