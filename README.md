@@ -220,7 +220,7 @@ Lakshmangarh, Rajasthan
     <td>30</td>
     <td>Complexity Analysis of Prim's and Kruskal's Algorithms</td>
     <td><a href="#program-30-Complexity-Analysis-of-Prims-and-Kruskals-Algorithms">Program 30</a></td>
-</tr>
+
 </tr>
 </table>
 
