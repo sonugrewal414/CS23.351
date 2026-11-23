@@ -215,7 +215,12 @@ Lakshmangarh, Rajasthan
     <td>29</td>
     <td>Complexity Analysis of Dijkstra and Bellman-Ford Algorithms</td>
     <td><a href="#program-29-Complexity-Analysis-of-Dijkstra-and-Bellman-Ford-Algorithms">Program 29</a></td>
-    
+
+    <tr>
+    <td>30</td>
+    <td>Complexity Analysis of Prim's and Kruskal's Algorithms</td>
+    <td><a href="#program-30-Complexity-Analysis-of-Prims-and-Kruskals-Algorithms">Program 30</a></td>
+</tr>
 </tr>
 </table>
 
@@ -2160,22 +2165,19 @@ for node, dist in distance.items():
 ## Aim
 
 To write a Python program to compare and visualize the time complexity of Dijkstra's Algorithm and Bellman-Ford Algorithm using a graph.
-import matplotlib.pyplot as plt
+
 
 ## Program
 
 ```
+import matplotlib.pyplot as plt
+
 V = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 
 
 E = [v * (v - 1) for v in V]
-
-
 dijkstra = [v**2 + e for v, e in zip(V, E)]
-
-
 bellman_ford = [v * e for v, e in zip(V, E)]
-
 
 plt.figure(figsize=(10, 6))
 
@@ -2206,3 +2208,56 @@ plt.show()
 
 <div style="page-break-after: always;"></div>
 
+# Program 30:Complexity Analysis of  Prim's and Kruskal's Algorithms
+
+## Aim
+
+To write a Python program to compare and visualize the time complexity of Prim's Algorithm and Kruskal's Algorithm using a graph.
+
+## Program
+
+```
+import matplotlib.pyplot as plt
+import math
+
+
+V = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+
+
+E = [v * (v - 1) // 2 for v in V]
+
+prims = [v ** 2 for v in V]
+
+kruskals = [e * math.log2(e) for e in E]
+
+
+plt.figure(figsize=(10, 6))
+
+plt.plot(V, prims, marker='o',
+         color='blue', label="Prim's O(V²)")
+
+plt.plot(V, kruskals, marker='s',
+         color='red', label="Kruskal's O(E log E)")
+
+
+plt.title("Time Complexity Comparison: Prim's vs Kruskal's")
+plt.xlabel("Number of Vertices (V)")
+plt.ylabel("Approximate Number of Operations")
+
+plt.legend()
+plt.grid(True)
+
+plt.tight_layout()
+plt.show()
+```
+
+## Sample Output
+<img width="1000" height="668" alt="image" src="https://github.com/user-attachments/assets/64a8045f-e6e6-4d01-bf55-d42fefece6fe" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
