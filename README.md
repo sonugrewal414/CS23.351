@@ -2384,3 +2384,651 @@ if len(selected_edges) != len(g.nodes) - 1:
 <div style="page-break-after: always;"></div>
 
 
+# Program 32: Kruskal's Algorithm
+
+## Aim
+
+To write a Python program to find the Minimum Spanning Tree (MST) of a connected weighted graph using Kruskal's Algorithm.
+
+## Program
+
+```
+class Graph:
+    def __init__(self, vertices):
+        self.vertices = vertices
+        self.edges = []
+
+    def add_edge(self, u, v, weight):
+        self.edges.append((weight, u, v))
+
+    def find(self, parent, vertex):
+        if parent[vertex] != vertex:
+            parent[vertex] = self.find(parent, parent[vertex])
+
+        return parent[vertex]
+
+    def union(self, parent, rank, u, v):
+        root_u = self.find(parent, u)
+        root_v = self.find(parent, v)
+
+        if root_u != root_v:
+            if rank[root_u] < rank[root_v]:
+                parent[root_u] = root_v
+            elif rank[root_u] > rank[root_v]:
+                parent[root_v] = root_u
+            else:
+                parent[root_v] = root_u
+                rank[root_u] += 1
+
+            return True
+
+        return False
+
+    def kruskal(self):
+        self.edges.sort()
+
+        parent = {}
+        rank = {}
+
+        for vertex in self.vertices:
+            parent[vertex] = vertex
+            rank[vertex] = 0
+
+        total_weight = 0
+        count = 0
+
+        print("Minimum Spanning Tree:")
+
+        for weight, u, v in self.edges:
+            if self.union(parent, rank, u, v):
+                print(u, "-", v, "Weight:", weight)
+                total_weight += weight
+                count += 1
+
+                if count == len(self.vertices) - 1:
+                    break
+
+        if count != len(self.vertices) - 1:
+            print("Graph is not connected.")
+            return
+
+        print("Total MST Weight:", total_weight)
+
+
+g = Graph(["A", "B", "C", "D", "E"])
+
+g.add_edge("A", "B", 2)
+g.add_edge("A", "C", 3)
+g.add_edge("B", "C", 1)
+g.add_edge("B", "D", 4)
+g.add_edge("C", "D", 5)
+g.add_edge("C", "E", 6)
+g.add_edge("D", "E", 2)
+
+g.kruskal()
+```
+
+## Sample Output
+
+<img width="827" height="167" alt="image" src="https://github.com/user-attachments/assets/49c141bc-a649-4ae4-8fa6-37dee6a83b96" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 33: Minimum Spanning Tree (MST)
+
+## Aim
+
+To write a Python program to represent and construct a Minimum Spanning Tree (MST) of a weighted connected graph and calculate its total weight.
+
+## Program
+
+```
+# Graph vertices
+vertices = ["A", "B", "C", "D", "E"]
+
+# Edges of the weighted graph
+edges = [
+    ("A", "B", 2),
+    ("A", "C", 3),
+    ("B", "C", 1),
+    ("B", "D", 4),
+    ("C", "D", 5),
+    ("C", "E", 6),
+    ("D", "E", 2)
+]
+
+# Minimum Spanning Tree edges
+mst = [
+    ("B", "C", 1),
+    ("A", "B", 2),
+    ("D", "E", 2),
+    ("B", "D", 4)
+]
+
+total_weight = 0
+
+print("Minimum Spanning Tree:")
+
+for u, v, weight in mst:
+    print(u, "-", v, "Weight:", weight)
+    total_weight += weight
+
+print("Total MST Weight:", total_weight)
+
+print("Number of Vertices:", len(vertices))
+print("Number of MST Edges:", len(mst))
+```
+
+## Sample Output
+
+<img width="1092" height="230" alt="image" src="https://github.com/user-attachments/assets/0b489214-f121-4c60-a8c4-e12d5e3ec4fe" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 34: Floyd-Warshall Algorithm
+
+## Aim
+
+To write a Python program to find the shortest paths between all pairs of vertices in a weighted graph using the Floyd-Warshall Algorithm.
+
+## Program
+
+```
+INF = float('inf')
+
+# Adjacency matrix
+graph = [
+    [0,   5,   INF, 10],
+    [INF, 0,   3,   INF],
+    [INF, INF, 0,   1],
+    [INF, INF, INF, 0]
+]
+
+n = len(graph)
+
+# Floyd-Warshall Algorithm
+for k in range(n):
+    for i in range(n):
+        for j in range(n):
+
+            if graph[i][k] + graph[k][j] < graph[i][j]:
+                graph[i][j] = graph[i][k] + graph[k][j]
+
+# Display shortest distance matrix
+print("Shortest Distance Matrix:")
+
+for i in range(n):
+    for j in range(n):
+        if graph[i][j] == INF:
+            print("INF", end=" ")
+        else:
+            print(graph[i][j], end=" ")
+    print()
+```
+
+## Sample Output
+
+<img width="1007" height="173" alt="image" src="https://github.com/user-attachments/assets/1d8d8297-fb15-46f8-a7be-44db6948574d" />
+
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 35: Floyd-Warshall Algorithm Using User Input
+
+## Aim
+
+To write a Python program to find the shortest paths between all pairs of vertices using the Floyd-Warshall Algorithm by taking the adjacency matrix as user input.
+
+## Program
+
+```
+INF = float('inf')
+
+# Input number of vertices
+n = int(input("Enter number of vertices: "))
+
+# Input adjacency matrix
+graph = []
+
+print("Enter adjacency matrix (-1 for no edge):")
+
+for i in range(n):
+    row = list(map(int, input().split()))
+
+    for j in range(n):
+        if row[j] == -1:
+            row[j] = INF
+
+    graph.append(row)
+
+# Floyd-Warshall Algorithm
+for k in range(n):
+    for i in range(n):
+        for j in range(n):
+
+            if graph[i][k] + graph[k][j] < graph[i][j]:
+                graph[i][j] = graph[i][k] + graph[k][j]
+
+# Display shortest distance matrix
+print("Shortest Distance Matrix:")
+
+for i in range(n):
+    for j in range(n):
+        if graph[i][j] == INF:
+            print("INF", end=" ")
+        else:
+            print(int(graph[i][j]), end=" ")
+    print()
+```
+
+## Sample Output
+
+<img width="396" height="227" alt="image" src="https://github.com/user-attachments/assets/2a8a6933-a4cd-49f4-a4cf-8019d1ac039c" />
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 36: Floyd-Warshall Algorithm with Source and Destination Input
+
+## Aim
+
+To write a Python program to find the shortest path between a given source and destination using the Floyd-Warshall Algorithm.
+
+## Program
+
+```
+INF = float('inf')
+
+n = int(input("Enter number of vertices: "))
+
+graph = []
+
+print("Enter adjacency matrix (-1 for no edge):")
+
+for i in range(n):
+    row = list(map(int, input().split()))
+
+    for j in range(n):
+        if row[j] == -1:
+            row[j] = INF
+
+    graph.append(row)
+
+dist = [row[:] for row in graph]
+
+next_node = [[None for j in range(n)] for i in range(n)]
+
+for i in range(n):
+    for j in range(n):
+        if dist[i][j] != INF:
+            next_node[i][j] = j
+
+# Floyd-Warshall Algorithm
+
+for k in range(n):
+    for i in range(n):
+        for j in range(n):
+            if dist[i][k] != INF and dist[k][j] != INF:
+                if dist[i][k] + dist[k][j] < dist[i][j]:
+                    dist[i][j] = dist[i][k] + dist[k][j]
+                    next_node[i][j] = next_node[i][k]
+
+# Taking source and destination
+
+source = int(input("Enter source vertex (1 to n): ")) - 1
+destination = int(input("Enter destination vertex (1 to n): ")) - 1
+
+if source < 0 or source >= n or destination < 0 or destination >= n:
+    print("Invalid vertex!")
+
+elif dist[source][destination] == INF:
+    print("No path exists.")
+
+else:
+    print("Shortest Distance:", dist[source][destination])
+
+    path = [source]
+    current = source
+
+    while current != destination:
+        current = next_node[current][destination]
+        path.append(current)
+
+    print("Shortest Path:", end=" ")
+
+    for i in range(len(path)):
+        print(path[i] + 1, end="")
+
+        if i < len(path) - 1:
+            print(" -> ", end="")
+
+    print()
+```
+
+## Sample Output
+
+<img width="380" height="222" alt="image" src="https://github.com/user-attachments/assets/64480d42-d218-4628-86da-9b41f35664ae" />
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 37: Finding the Minimum Distance Between Two Vertices Using Floyd-Warshall Algorithm
+
+## Question Statement
+
+Write a Python program to find the minimum distance between two given vertices in a weighted graph using the Floyd-Warshall Algorithm.
+
+## Aim
+
+To implement the Floyd-Warshall Algorithm to find the shortest distance between two vertices in a graph.
+
+## Program
+
+```
+INF = float('inf')
+
+# Adjacency matrix
+graph = [
+    [0, 5, INF, 10],
+    [INF, 0, 3, INF],
+    [INF, INF, 0, 1],
+    [INF, INF, INF, 0]
+]
+
+n = len(graph)
+
+# Copy graph into distance matrix
+dist = [row[:] for row in graph]
+
+# Floyd-Warshall Algorithm
+for k in range(n):
+    for i in range(n):
+        for j in range(n):
+
+            if dist[i][k] != INF and dist[k][j] != INF:
+
+                if dist[i][k] + dist[k][j] < dist[i][j]:
+                    dist[i][j] = dist[i][k] + dist[k][j]
+
+# Take source and destination
+source = int(input("Enter source vertex (1 to 4): ")) - 1
+destination = int(input("Enter destination vertex (1 to 4): ")) - 1
+
+# Display minimum distance
+if source < 0 or source >= n or destination < 0 or destination >= n:
+
+    print("Invalid vertex!")
+
+elif dist[source][destination] == INF:
+
+    print("No path exists.")
+
+else:
+
+    print("Minimum Distance:",
+          dist[source][destination])
+```
+
+## Sample Output
+
+<img width="661" height="90" alt="image" src="https://github.com/user-attachments/assets/2db605d5-a264-4891-8149-e8002aa302a1" />
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 38: Comparison of Fibonacci Series Using Dynamic Programming and Recursion
+
+## Aim
+
+To write a Python program to compare the execution time of Fibonacci series using Dynamic Programming and Recursion with the help of a graph.
+
+## Program
+
+```
+import time
+import matplotlib.pyplot as plt
+
+# Fibonacci using Recursion
+def fibonacci_recursive(n):
+    if n <= 1:
+        return n
+    return fibonacci_recursive(n - 1) + fibonacci_recursive(n - 2)
+
+
+# Fibonacci using Dynamic Programming
+def fibonacci_dp(n):
+    if n <= 1:
+        return n
+
+    dp = [0] * (n + 1)
+    dp[1] = 1
+
+    for i in range(2, n + 1):
+        dp[i] = dp[i - 1] + dp[i - 2]
+
+    return dp[n]
+
+
+# Input values
+numbers = [10, 20, 25, 30, 35]
+
+recursive_times = []
+dp_times = []
+
+# Measure execution time
+for n in numbers:
+
+    start = time.time()
+    fibonacci_recursive(n)
+    end = time.time()
+    recursive_times.append(end - start)
+
+    start = time.time()
+    fibonacci_dp(n)
+    end = time.time()
+    dp_times.append(end - start)
+
+
+# Display execution times
+print("Number\tRecursive Time\tDP Time")
+
+for i in range(len(numbers)):
+    print(numbers[i], "\t", recursive_times[i], "\t", dp_times[i])
+
+
+# Plot comparison graph
+plt.plot(numbers, recursive_times, marker='o',
+         label='Recursion')
+
+plt.plot(numbers, dp_times, marker='s',
+         label='Dynamic Programming')
+
+plt.xlabel("Input Size (n)")
+plt.ylabel("Execution Time (seconds)")
+plt.title("Fibonacci: Recursion vs Dynamic Programming")
+
+plt.show()
+```
+
+## Sample Output
+
+<img width="1608" height="863" alt="image" src="https://github.com/user-attachments/assets/f0ecea5e-411c-4571-bb85-4d3a86b87d35" />
+
+[Back to Index](#index)
+
+---
+<div style="page-break-after: always;"></div>
+
+# Program 39: 0/1 Knapsack Problem
+
+## Aim
+
+To implement the 0/1 Knapsack Problem using a greedy approach and calculate the total weight and profit of selected items.
+
+## Program
+```
+def greedy_knapsack(weights, profits, capacity):
+
+    n = len(weights)
+
+    # Calculate profit/weight ratio
+    items = []
+
+    for i in range(n):
+        ratio = profits[i] / weights[i]
+        items.append((ratio, weights[i], profits[i], i + 1))
+
+    # Sort by decreasing ratio
+    items.sort(reverse=True)
+
+    total_profit = 0
+    total_weight = 0
+
+    print("Selected Items")
+
+    for ratio, weight, profit, item_no in items:
+
+        if total_weight + weight <= capacity:
+
+            total_weight += weight
+            total_profit += profit
+
+            print("Item:", item_no,
+                  "Weight:", weight,
+                  "Profit:", profit)
+
+    print("Total Weight:", total_weight)
+    print("Total Profit:", total_profit)
+
+
+# Main program
+
+weights = [10, 20, 30]
+profits = [60, 100, 120]
+capacity = 50
+
+greedy_knapsack(weights, profits, capacity)
+```
+
+## Sample Output
+
+<img width="1126" height="332" alt="image" src="https://github.com/user-attachments/assets/5c378bf9-f1b4-45bd-837d-e85dab4006c3" />
+
+
+[Back to Index](#index)
+
+---
+
+<div style="page-break-after: always;"></div>
+
+# Program 40: Fractional Knapsack Problem
+
+## Aim
+
+To implement the Fractional Knapsack Problem using a greedy approach and find the maximum profit.
+
+## Program
+
+```
+def fractional_knapsack(weights, profits, capacity):
+
+    n = len(weights)
+
+    # Calculate profit/weight ratio
+    items = []
+
+    for i in range(n):
+        ratio = profits[i] / weights[i]
+        items.append((ratio, weights[i], profits[i], i + 1))
+
+    # Sort items by decreasing ratio
+    items.sort(reverse=True)
+
+    total_profit = 0
+    total_weight = 0
+
+    print("\nSelected Items:")
+
+    for ratio, weight, profit, item_no in items:
+
+        if capacity >= weight:
+
+            # Take a complete item
+            capacity = capacity - weight
+            total_weight = total_weight + weight
+            total_profit = total_profit + profit
+
+            print("Item:", item_no)
+            print("Weight:", weight)
+            print("Profit:", profit)
+
+        else:
+
+            # Take a fractional item
+            fraction = capacity / weight
+
+            total_profit = total_profit + profit * fraction
+            total_weight = total_weight + capacity
+
+            print("Item:", item_no)
+            print("Fraction:", round(fraction, 2))
+            print("Profit:", round(profit * fraction, 2))
+
+            break
+
+    print("\nTotal Weight:", total_weight)
+    print("Total Profit:", round(total_profit, 2))
+
+
+# Main Program
+
+n = int(input("Enter number of items: "))
+
+weights = []
+profits = []
+
+for i in range(n):
+    weights.append(float(input("Enter weight: ")))
+    profits.append(float(input("Enter profit: ")))
+
+capacity = float(input("Enter knapsack capacity: "))
+
+fractional_knapsack(weights, profits, capacity)
+```
+
+## Sample Output
+
+<img width="757" height="417" alt="image" src="https://github.com/user-attachments/assets/553bd6a1-1301-4da2-b55e-35ab3c878c39" />
+
+
+[Back to Index](#index)
+
+
