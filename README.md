@@ -1940,7 +1940,8 @@ graph.BFS(A)
 
 ## Sample Output
 
-<img width="180" height="175" alt="image" src="https://github.com/user-attachments/assets/7b1c318a-f6e9-4a3f-8342-869920f46de6" />
+<img width="1050" height="302" alt="image" src="https://github.com/user-attachments/assets/452dea71-2cd7-4801-9c1a-12f9ddd814d1" />
+
 
 
 [Back to Index](#index)
@@ -2005,8 +2006,7 @@ graph.DFS(A)
 
 ## Sample Output
 
-<img width="161" height="164" alt="image" src="https://github.com/user-attachments/assets/2e1911a9-4508-4be6-9abc-461c608b9e8f" />
-
+<img width="747" height="235" alt="image" src="https://github.com/user-attachments/assets/d3e842bd-bb03-4ddd-9ec2-42c6d831e65c" />
 
 [Back to Index](#index)
 
@@ -2080,7 +2080,7 @@ for node, dist in distance.items():
 
 ## Sample Output
 
-<img width="278" height="188" alt="image" src="https://github.com/user-attachments/assets/4c4e2335-88eb-4d68-85f1-1d0ffcc2ad7e" />
+<img width="1032" height="286" alt="image" src="https://github.com/user-attachments/assets/cb36eb5c-19ac-46c1-9ca7-07cf2ec08e79" />
 
 
 [Back to Index](#index)
@@ -2156,8 +2156,7 @@ for node, dist in distance.items():
 
 ## Sample Output
 
-<img width="292" height="109" alt="image" src="https://github.com/user-attachments/assets/a036d220-cbf1-4630-87bf-3888cfc743f2" />
-
+<img width="682" height="177" alt="image" src="https://github.com/user-attachments/assets/0cbe252f-4a40-4a77-b0d7-cc5d417065cc" />
 
 [Back to Index](#index)
 
