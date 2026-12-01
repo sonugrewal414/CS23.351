@@ -1719,13 +1719,6 @@ graph.print_graph()
 
 To write a Python program using classes and objects to represent a directed graph and display its adjacency list.
 
-A: Given Directed Graph:
-
-<img width="666" height="325" alt="image" src="https://github.com/user-attachments/assets/726dfd5b-bc84-451b-adef-742c90bf552e" />
-
-B: Given Directed Graph
-
-<img width="767" height="450" alt="image" src="https://github.com/user-attachments/assets/cc46920d-c64d-479f-9d6a-c511d0063ea6" />
 
 ## Program
 
@@ -1821,11 +1814,11 @@ graph.print_graph()
 
 ```A: Output```
 
-<img width="328" height="200" alt="image" src="https://github.com/user-attachments/assets/8977993b-a2a3-4af3-9b94-6dc4dcac5315" />
+<img width="485" height="190" alt="image" src="https://github.com/user-attachments/assets/194b5b4a-5d60-46b2-882f-cbdd7a02013f" />
 
 ```B: Ouput```
 
-<img width="381" height="216" alt="image" src="https://github.com/user-attachments/assets/18cc5ff6-3f5b-416d-ae51-3880a1a12ca7" />
+<img width="815" height="202" alt="image" src="https://github.com/user-attachments/assets/7ce863e9-db0d-42b3-b166-503c102aec3a" />
 
 
 [Back to Index](#index)
