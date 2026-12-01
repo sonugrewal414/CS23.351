@@ -465,12 +465,11 @@ tracemalloc.stop()
 
 A: MEMORY USING sys.getsizeof()
 
-<img width="452" height="132" alt="image" src="https://github.com/user-attachments/assets/7b22debb-1048-4ef4-bb55-d5a3c84f160c" />
+<img width="653" height="102" alt="image" src="https://github.com/user-attachments/assets/ba5cda07-b825-4a0a-b12b-4eb41a586fa8" />
 
 B: MEMORY USING tracemalloc
 
-<img width="395" height="132" alt="image" src="https://github.com/user-attachments/assets/edc6ffd8-e89e-4897-8db4-abb5ae91b264" />
-
+<img width="503" height="110" alt="image" src="https://github.com/user-attachments/assets/f6e4baa6-b898-46f2-a501-e6ac500da6f0" />
 
 [Back to Index](#index)
 
@@ -515,7 +514,7 @@ plt.show()
 
 ## Sample Output
 
-<img width="758" height="587" alt="image" src="https://github.com/user-attachments/assets/0d175c67-8720-482b-b64f-d813409e99bf" />
+<img width="791" height="677" alt="image" src="https://github.com/user-attachments/assets/338a42a3-7cf2-468d-9826-6a96a70d38db" />
 
 
 [Back to Index](#index)
@@ -580,7 +579,7 @@ if not found:
 
 ## Sample Output
 
-<img width="361" height="127" alt="image" src="https://github.com/user-attachments/assets/f5be8ca7-6829-4aaa-aeaf-4777869861e4" />
+<img width="472" height="126" alt="image" src="https://github.com/user-attachments/assets/a10ea6bb-4db0-44b0-af9d-e2a9712eea7b" />
 
 
 [Back to Index](#index)
@@ -712,7 +711,8 @@ print("Largest element:", largest)
 
 ## Sample Output
 
-<img width="362" height="135" alt="image" src="https://github.com/user-attachments/assets/68990033-be53-44b4-996d-f040c08420af" />
+<img width="461" height="95" alt="image" src="https://github.com/user-attachments/assets/dff047de-4a31-4a6f-9b62-dc8209ccb415" />
+
 
 
 [Back to Index](#index)
@@ -766,7 +766,8 @@ print("Smallest element:", smallest)
 
 ## Sample Output
 
-<img width="355" height="121" alt="image" src="https://github.com/user-attachments/assets/8deaa4bf-e0ce-4da1-8461-d5f0f1a70798" />
+<img width="615" height="100" alt="image" src="https://github.com/user-attachments/assets/f546c093-8b32-40e9-a97a-355ad04cf671" />
+
 
 
 [Back to Index](#index)
@@ -869,11 +870,12 @@ print("Array in descending order:", arr)
 
 A: Bubble Sort- Ascending Order
 
-<img width="538" height="111" alt="image" src="https://github.com/user-attachments/assets/d77fb71f-73cf-420c-8722-3acf715be15d" />
+<img width="657" height="81" alt="image" src="https://github.com/user-attachments/assets/539fd61c-29e3-48c6-ba1d-309026fd6f16" />
 
 B: Bubble Sort- Descending Order
 
-<img width="561" height="125" alt="image" src="https://github.com/user-attachments/assets/5699043f-a5c9-4f34-81df-cc66a36d69d4" />
+<img width="686" height="96" alt="image" src="https://github.com/user-attachments/assets/be188f01-027d-4f4c-91fc-e64447465188" />
+
 
 [Back to Index](#index)
 
