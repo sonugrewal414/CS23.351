@@ -377,11 +377,12 @@ plt.show()
 
 A: SINGLE-LINE GRAPH
 
-<img width="773" height="585" alt="image" src="https://github.com/user-attachments/assets/2858b7a8-4c67-486d-80d9-5b05699abf22" />
+<img width="791" height="680" alt="image" src="https://github.com/user-attachments/assets/249e4f7f-af77-4b1e-abe9-b9b7244cde6c" />
+
 
 B: MULTIPLE-LINE GRAPH
 
-<img width="752" height="582" alt="image" src="https://github.com/user-attachments/assets/10ea1cc6-3103-464d-9435-4c285e0ad2a6" />
+<img width="790" height="695" alt="image" src="https://github.com/user-attachments/assets/ff697a71-6097-434f-b5ca-3745377e5e2b" />
 
 
 [Back to Index](#index)
@@ -424,11 +425,8 @@ print("Execution Time:", execution_time, "seconds")
 
 A: EXECUTION TIME USING time
 
-<img width="550" height="137" alt="image" src="https://github.com/user-attachments/assets/4a59ff59-278d-4172-8c88-3a76740ea1da" />
+<img width="522" height="147" alt="image" src="https://github.com/user-attachments/assets/45f01652-a5a7-4952-8d10-460e2a76061c" />
 
-B: EXECUTION TIME USING timeit
-
-<img width="532" height="118" alt="image" src="https://github.com/user-attachments/assets/33e902f7-de7e-4ba1-b3f9-d9a2ae968be8" />
 
 
 [Back to Index](#index)
