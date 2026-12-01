@@ -870,11 +870,12 @@ print("Array in descending order:", arr)
 
 A: Bubble Sort- Ascending Order
 
-<img width="657" height="81" alt="image" src="https://github.com/user-attachments/assets/539fd61c-29e3-48c6-ba1d-309026fd6f16" />
+<img width="671" height="107" alt="image" src="https://github.com/user-attachments/assets/bddbf554-042b-4135-bbb5-f6377c4118db" />
+
 
 B: Bubble Sort- Descending Order
 
-<img width="686" height="96" alt="image" src="https://github.com/user-attachments/assets/be188f01-027d-4f4c-91fc-e64447465188" />
+<img width="670" height="110" alt="image" src="https://github.com/user-attachments/assets/f9fbee22-2e94-415b-96ea-4b2b103257c9" />
 
 
 [Back to Index](#index)
@@ -966,7 +967,8 @@ print("Sorted array:", quick_sort(arr))
 
 ## Sample Output
 
-<img width="467" height="117" alt="image" src="https://github.com/user-attachments/assets/6ff8082c-d050-4070-8ede-72ad1ea18d2e" />
+<img width="626" height="132" alt="image" src="https://github.com/user-attachments/assets/90337e32-12b5-48d8-b487-be7c5c427edf" />
+
 
 
 [Back to Index](#index)
@@ -1083,8 +1085,7 @@ print("Sorted array:", merge_sort(arr))
 
 ## Sample Output
 
-<img width="445" height="122" alt="image" src="https://github.com/user-attachments/assets/f564234d-b1d5-4700-9ab2-96966035aa61" />
-
+<img width="791" height="152" alt="image" src="https://github.com/user-attachments/assets/5260ec6e-e346-40ae-b86d-e2863e47fd14" />
 
 [Back to Index](#index)
 
@@ -1154,7 +1155,8 @@ print("Sorted array:", insertion_sort(arr))
 
 ## Sample Output
 
-<img width="503" height="97" alt="image" src="https://github.com/user-attachments/assets/724c2ea0-32c9-4dcb-94e6-0a82ce3ed396" />
+<img width="637" height="127" alt="image" src="https://github.com/user-attachments/assets/6b00c9f6-7e6f-488f-9942-f09fccbbee14" />
+
 
 
 [Back to Index](#index)
@@ -1251,7 +1253,8 @@ print("Sorted array:", bucket_sort(arr))
 
 ## Sample Output
 
-<img width="662" height="107" alt="image" src="https://github.com/user-attachments/assets/824828e5-9a25-46b0-ae46-0f043d051474" />
+<img width="702" height="151" alt="image" src="https://github.com/user-attachments/assets/5ae8521b-485c-4d14-8980-d6d9ac77aafc" />
+
 
 
 [Back to Index](#index)
@@ -1302,7 +1305,8 @@ print("Array after insertion:", arr)
 
 ## Sample Output
 
-<img width="555" height="90" alt="image" src="https://github.com/user-attachments/assets/9e8262a0-5dc6-447b-96a0-0d5a96a78950" />
+<img width="661" height="103" alt="image" src="https://github.com/user-attachments/assets/9e6ae80d-9edb-41b1-8ba0-50bb0db6a51e" />
+
 
 
 [Back to Index](#index)
@@ -1359,7 +1363,8 @@ print("Array after insertion:", arr)
 
 ## Sample Output
 
-<img width="567" height="96" alt="image" src="https://github.com/user-attachments/assets/65bb4c68-4b01-44ba-96d6-75ec2e2a0acd" />
+<img width="617" height="92" alt="image" src="https://github.com/user-attachments/assets/33b98775-b18d-4d35-9975-35b66145ac82" />
+
 
 
 [Back to Index](#index)
@@ -1410,7 +1415,8 @@ print("Array after deletion:", arr)
 
 ## Sample Output
 
-<img width="450" height="120" alt="image" src="https://github.com/user-attachments/assets/c9e0d112-5da8-4ebf-87eb-f5e310248de3" />
+ <img width="611" height="72" alt="image" src="https://github.com/user-attachments/assets/ca586aef-0e6c-432a-98ab-f4a285f76a6a" />
+
 
 
 [Back to Index](#index)
@@ -1481,8 +1487,8 @@ else:
 ```
 
 ## Sample Output
+<img width="566" height="97" alt="image" src="https://github.com/user-attachments/assets/94c6a85d-1fe8-46db-808e-2d9529b05f52" />
 
-<img width="447" height="118" alt="image" src="https://github.com/user-attachments/assets/3860d6cd-2695-4951-8a85-54d690dcf3a0" />
 
 
 [Back to Index](#index)
@@ -1534,7 +1540,8 @@ print("Factorial:", factorial(num))
 
 ## Sample Output
 
-<img width="365" height="130" alt="image" src="https://github.com/user-attachments/assets/1108b32f-cbf7-43c5-8eda-b518062d7c72" />
+<img width="631" height="110" alt="image" src="https://github.com/user-attachments/assets/77bba7d9-60da-40bd-86aa-aef5bd755ca7" />
+
 
 
 [Back to Index](#index)
@@ -1586,7 +1593,7 @@ print("Sum:", sum_numbers(num))
 
 ## Sample Output
 
-<img width="341" height="132" alt="image" src="https://github.com/user-attachments/assets/63fe6553-c7e4-4092-a11a-f717bf896310" />
+<img width="618" height="101" alt="image" src="https://github.com/user-attachments/assets/85e6423d-b4b8-45b7-aa3b-1bb268729acd" />
 
 
 [Back to Index](#index)
@@ -1641,8 +1648,7 @@ for i in range(num):
 ```
 
 ## Sample Output
-
-<img width="355" height="145" alt="image" src="https://github.com/user-attachments/assets/eb9db17e-7763-43ea-abd5-8e36ff1548b1" />
+<img width="580" height="122" alt="image" src="https://github.com/user-attachments/assets/032353fe-148d-4378-96e0-3d7b840b7506" />
 
 
 [Back to Index](#index)
@@ -1698,7 +1704,7 @@ graph.print_graph()
 
 ## Sample Output
 
-<img width="402" height="165" alt="image" src="https://github.com/user-attachments/assets/753e9cfc-98eb-4740-9729-d86b77e3bba6" />
+<img width="592" height="167" alt="image" src="https://github.com/user-attachments/assets/9762128c-2602-499f-a827-cd676e578a5f" />
 
 
 [Back to Index](#index)
